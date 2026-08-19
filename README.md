@@ -4,9 +4,9 @@ Spark is an independent utility for organizing and launching Ren'Py visual novel
 
 | | |
 |---|---|
-| <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s1_230x499bb.webp" width="100%"/> | <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s2_230x499bb.webp" width="100%"/> |
-| <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s3_230x499bb.webp" width="100%"/> | <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s4_230x499bb.webp" width="100%"/> |
-| <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s5_230x499bb.webp" width="100%"/> | |
+| <img src="https://raw.githubusercontent.com/RipeStore/icons/main/SPARK/s1_230x499bb.webp" width="100%"/> | <img src="https://raw.githubusercontent.com/RipeStore/icons/main/SPARK/s2_230x499bb.webp" width="100%"/> |
+| <img src="https://raw.githubusercontent.com/RipeStore/icons/main/SPARK/s3_230x499bb.webp" width="100%"/> | <img src="https://raw.githubusercontent.com/RipeStore/icons/main/SPARK/s4_230x499bb.webp" width="100%"/> |
+| <img src="https://raw.githubusercontent.com/RipeStore/icons/main/SPARK/s5_230x499bb.webp" width="100%"/> | |
 
 Launch and Play Your Novels with Ease
 Import and start your favorite Ren'Py visual novels directly in Spark. Once added, your titles are ready to launch with a tap, so you can focus on reading and playing instead of manual setup.
