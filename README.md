@@ -2,6 +2,12 @@ Spark: The Essential Tool for Managing Ren'Py Visual Novels
 
 Spark is an independent utility for organizing and launching Ren'Py visual novels. It is not affiliated with or supported by the official Ren'Py project. For any issues with this app, please contact Spark support, not the Ren'Py team.
 
+| | |
+|---|---|
+| <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s1_230x499bb.webp" width="100%"/> | <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s2_230x499bb.webp" width="100%"/> |
+| <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s3_230x499bb.webp" width="100%"/> | <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s4_230x499bb.webp" width="100%"/> |
+| <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s5_230x499bb.webp" width="100%"/> | |
+
 Launch and Play Your Novels with Ease
 Import and start your favorite Ren'Py visual novels directly in Spark. Once added, your titles are ready to launch with a tap, so you can focus on reading and playing instead of manual setup.
 
@@ -57,12 +63,6 @@ While Spark is not affiliated with Ren'Py, it is designed as a powerful companio
 
 Additional Licensing Information
 Ren'Py includes free software licensed under various terms, including the GNU Lesser General Public License. For a complete list of included software and license details, please visit the official Ren'Py website.
-
-| | |
-|---|---|
-| <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s1_230x499bb.webp" width="100%"/> | <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s2_230x499bb.webp" width="100%"/> |
-| <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s3_230x499bb.webp" width="100%"/> | <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s4_230x499bb.webp" width="100%"/> |
-| <img src="https://cdn.jsdelivr.net/gh/RipeStore/icons@main/SPARK/s5_230x499bb.webp" width="100%"/> | |
 
 Terms of Use
 https://spark.devl.ai/reference/terms/
